@@ -1,5 +1,7 @@
 # clipdeck
 
+**Deutsch** | [English](README.en.md)
+
 Clip-Recorder für Linux: clipdeck nimmt dauerhaft im Hintergrund in einen
 Replay-Puffer auf. Ein Tastendruck (Standard: **F8**) speichert die letzten
 Sekunden als Videodatei, ideal für Gaming-Highlights.
