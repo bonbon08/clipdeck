@@ -14,6 +14,8 @@ Clip recorder for Linux: clipdeck continuously records into a replay buffer in t
 
 > clipdeck is an independent project and is not affiliated with Medal.tv or other clip services.
 
+<img src="docs/img/screenshot.png" width="360" alt="clipdeck main window">
+
 ## Installation
 
 ### Arch Linux

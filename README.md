@@ -15,6 +15,8 @@ Sekunden als Videodatei, ideal für Gaming-Highlights.
 
 > clipdeck ist ein unabhängiges Projekt und steht in keiner Verbindung zu Medal.tv oder anderen Clip-Diensten.
 
+<img src="docs/img/screenshot.png" width="360" alt="Hauptfenster von clipdeck">
+
 ## Installation
 
 ### Arch Linux
